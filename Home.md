@@ -1,0 +1,1 @@
+Hi. I hope that this helps you to be able to understand jquery.
